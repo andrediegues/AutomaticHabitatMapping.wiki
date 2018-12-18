@@ -48,15 +48,10 @@ To install it follow the [Wiki](https://github.com/LSTS/neptus/wiki) of the LSTS
 ## WorkFlow
 ![amh](https://user-images.githubusercontent.com/17827185/50148222-d6ee8900-02af-11e9-8f88-265fd1bcd9ef.jpg)
 
-To apply the filters available use:
-    
-    python3 imageProcessing.py [path to the photos directory]
-
-
-**WARNING:** Depending on the amount of photos on the directory, this process may take a while and it'll be using all the threads available on your CPU. If you do not want to use all your threads please edit all occurrences of this line in the **imageProcessing.py** file:
-
-    processes = mp.cpu_count() 
-
-and change the value __mp.cpu_count()__ for the number of your choice.
+* [[Phase 1]]: Image retrieval and Processing 
+* [[Phase 2]]: Mannual annotation using [Hijack](https://github.com/andrediegues/HIjACk)
+* [[Phase 3]]: Predictive Modelling
+* [[Phase 4]]: Associating sidescan sonar images to optic images
+* [[Phase 5]]: Predictive Modelling
 
 ## References
