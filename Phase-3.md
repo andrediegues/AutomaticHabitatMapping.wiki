@@ -21,3 +21,5 @@ Afterwards just train the model.
 Similarly, using the notebook CNNTesting.ipynb, we create the test environment using the `createTestDirectory` function. Afterwards, just change the path to your weights and run. If you wanto to test a VGG16 model run from 'VGG16 with Dropout' and change the value of `name` to the path of the weight.
 
 After running the notebook you should have available in your working directory a CSV file with the predictions performed.
+
+P.S.: In case of any doubts, the FineTuning.ipynb notebook available in [test](https://github.com/andrediegues/AutomaticHabitatMapping/test/) contain more code.
