@@ -52,7 +52,7 @@ To install it follow the [Wiki](https://github.com/LSTS/neptus/wiki) of the LSTS
 * Phase 2: Mannual annotation using [Hijack](https://github.com/andrediegues/HIjACk)
 * [[Phase 3]]: Optic Predictive Modelling
 * [[Phase 4]]: Associating sidescan sonar images to optic images
-* [[Phase 5]]: Sidescan Sonar Predictive Modelling
+* [[Phase 5]]: Sidescan Sonar Predictive Modelling (In Progress)
 
 ## References
 * In Proceedings: A. Diegues, J. Pinto and P. Ribeiro, IEEE OES AUV 2018, Automatic Habitat Mapping using Convolutional Neural Networks, 2018.
