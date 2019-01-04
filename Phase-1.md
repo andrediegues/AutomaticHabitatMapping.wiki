@@ -1,6 +1,6 @@
 # Image Retrieval and Processing
 
-In [src](https://github.com/andrediegues/AutomaticHabitatMapping/src/), you can find the code and notebooks that were used. For this phase, we first need to export the images from Neptus MRA by using the "VideoToFrames" exporter for optic images and the "Filtered sidescan" exporter for sidescan sonar images. in both these exporters, you will need to choose the roll, pitch and altitude values from which you want to filter the data. These values should be considered with respect to the turbidity of the water when retrieving and should match the altitude of the plan.
+In [src](https://github.com/andrediegues/AutomaticHabitatMapping/tree/master/src), you can find the code and notebooks that were used. For this phase, we first need to export the images from Neptus MRA by using the "VideoToFrames" exporter for optic images and the "Filtered sidescan" exporter for sidescan sonar images. in both these exporters, you will need to choose the roll, pitch and altitude values from which you want to filter the data. These values should be considered with respect to the turbidity of the water when retrieving and should match the altitude of the plan.
 
 After running the exporters, a CSV file is generated with info of the state of the AUV (roll, pitch, altitude, latitude, longitude, timestamp, etc). The photos that were in the values introduced in the exporter are copied to a folder inside mra directory. 
 
