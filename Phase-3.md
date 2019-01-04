@@ -1,6 +1,6 @@
 # Optic Predictive Modelling
 
-Here we explain how we train and test the models. Since we're adding Dropout to the VGG16 and not on the InceptionV3, DenseNet or ResNet50 we used different filenames that you can find in the notebook folder in [src](https://github.com/andrediegues/AutomaticHabitatMapping/src/): VGGTraining.ipynb and CNNTraining.ipynb
+Here we explain how we train and test the models. Since we're adding Dropout to the VGG16 and not on the InceptionV3, DenseNet or ResNet50 we used different filenames that you can find in the notebook folder in [src](https://github.com/andrediegues/AutomaticHabitatMapping/tree/master/src): VGGTraining.ipynb and CNNTraining.ipynb
 
 ### Preparing the training environment
 
@@ -22,4 +22,4 @@ Similarly, using the notebook CNNTesting.ipynb, we create the test environment u
 
 After running the notebook you should have available in your working directory a CSV file with the predictions performed.
 
-P.S.: In case of any doubts, the FineTuning.ipynb notebook available in [test](https://github.com/andrediegues/AutomaticHabitatMapping/test/) contain more code.
+P.S.: In case of any doubts, the Fine-Tuning.ipynb notebook available in [test](https://github.com/andrediegues/AutomaticHabitatMapping/tree/master/test) contain more code.
